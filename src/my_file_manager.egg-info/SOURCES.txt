@@ -1,0 +1,11 @@
+README.md
+pyproject.toml
+src/file_manager/__init__.py
+src/file_manager/app.py
+src/file_manager/filesystem.py
+src/file_manager/operations.py
+src/my_file_manager.egg-info/PKG-INFO
+src/my_file_manager.egg-info/SOURCES.txt
+src/my_file_manager.egg-info/dependency_links.txt
+src/my_file_manager.egg-info/top_level.txt
+tests/test_filesystem.py
